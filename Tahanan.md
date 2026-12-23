@@ -16,7 +16,7 @@ Python CLI na sumusuri ng directory at gumagawa ng Markdown tree structure.
 ## Isang Halimbawa
 
 ```bash
-sangaylikha -l ./src -r docs/STRUKTURA.md -p "Estruktura ng Proyekto"
+sangaylikha -l ./src -r docs/ESTRUKTURA.md -p "Estruktura ng Proyekto"
 ```
 
 ## Mga Link
